@@ -56,3 +56,8 @@
 /* Com metas, o grid recua para não encostar nelas. */
 .pagina.com-metas-topo .modulos{top:calc(var(--fundo-margem) + var(--fundo-tipo-meta) + var(--fundo-espaco))}
 .pagina.com-metas-base .modulos{bottom:calc(var(--fundo-margem) + var(--fundo-tipo-meta) + var(--fundo-espaco))}
+/* No story, o recuo parte das margens do story (corrige: antes partia de --fundo-margem). */
+.pagina.story.com-metas-topo .modulos{top:calc(var(--story-margem-topo) + var(--fundo-tipo-meta) + var(--fundo-espaco))}
+.pagina.story.com-metas-base .modulos{bottom:calc(var(--story-margem-base) + var(--fundo-tipo-meta) + var(--fundo-espaco))}
+/* Metas lado a lado: sem o espaço entre parágrafos (corrige desalinhamento ano/local). */
+.metas p+p{margin-top:0}
