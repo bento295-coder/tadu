@@ -25,5 +25,6 @@
 - [ ] Definir o limite de ocupação do Fundo (hoje 85%, provisório).
 - [ ] Testar disposições novas do Fundo (ainda não testadas) quando fizer sentido.
 - [x] Briefing do Fundo (`briefing/briefing-fundo.md`).
-- [ ] Fundo, a peça livre (etapa 5): primeira produção real com briefing completo. *Base pronta: tokens, componentes, formatos, regras, checagens e briefing.*
-- [ ] Comparar Editorial e Fundo (etapa 6).
+- [x] Fundo, a peça livre (etapa 5): primeira produção com briefing completo. *Base pronta: tokens, componentes, formatos, regras, checagens e briefing.*
+- [x] Comparar Editorial e Fundo (etapa 6). Ver `comparacao.md`.
+- [ ] Avaliação do diretor de arte: sequência do Fundo e páginas exploratórias (1 e 3).

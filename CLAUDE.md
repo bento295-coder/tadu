@@ -69,9 +69,9 @@ Para gerar as bonecas: Playwright (`require('playwright')`), screenshot de cada 
 3. Briefing guiado ✓ (Editorial e Fundo)
 4. Peça fixa: Editorial ✓
 5. Peça livre: Fundo ✓ (base pronta)
-6. **Comparar as duas** ← próxima
+6. Comparar as duas ✓ (`comparacao.md`)
 
-Os testes até agora usaram **casos antigos** (Mercado Central). Falta testar com **material real e novo**. Ver `checklist.md`.
+Os testes até agora usaram **casos antigos** (Mercado Central). Próximos passos: avaliação do diretor de arte sobre o Fundo, **enquadramento** da foto nas duas peças e teste com **material real e novo**. Ver `checklist.md`.
 
 ## Decisões de base da CRU IA
 
