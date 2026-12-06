@@ -1,0 +1,84 @@
+/* ============================================================
+   TADU · TOKENS (v0, provisório)
+   Cada token: valor + sentido. Fonte única para humanos e IA.
+   ============================================================ */
+
+:root {
+  /* ---------- COR ---------- */
+  /* Preto absoluto. Fundo de pranchas e texto sobre foto clara.
+     Não confundir com cinza-escuro: nunca usar #111, #222 etc. */
+  --cor-preto: #000000;
+
+  /* Branco absoluto. Cor padrão do texto sobre foto.
+     Não confundir com off-white/creme: nunca usar #FAFAFA, #F5F0E8 etc. */
+  --cor-branco: #FFFFFF;
+
+  /* ---------- TIPOGRAFIA ---------- */
+  /* Fonte única. Provisória até termos a fonte oficial da Tadu.
+     Sempre em caixa alta nos editoriais. */
+  --fonte: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --fonte-peso: 500;
+  --fonte-caixa: uppercase;
+
+  /* Título: a frase principal da arte (ex.: "BALCÕES PELA TADU").
+     Faixa permitida: 60 a 76px. Padrão 68px. */
+  --tipo-titulo-min: 60px;
+  --tipo-titulo-max: 76px;
+  --tipo-titulo: 68px;
+
+  /* Assinatura: nome do projeto/cliente (ex.: "ELENINHA").
+     Faixa permitida: 44 a 60px. Padrão 52px.
+     Sempre menor ou igual ao título. */
+  --tipo-assinatura-min: 44px;
+  --tipo-assinatura-max: 60px;
+  --tipo-assinatura: 52px;
+
+  /* Entrelinha fechada: as linhas quase se tocam, como nas referências. */
+  --entrelinha: 0.95;
+
+  /* ---------- ESPAÇO ---------- */
+  /* Margem: distância mínima de qualquer texto até a borda da arte. */
+  --margem: 80px;
+
+  /* Margens do texto no STORY (a foto continua sangrando até a borda).
+     Protegem o texto da interface do Instagram. Laterais seguem --margem. */
+  --story-margem-topo: 240px;
+  --story-margem-base: 80px;
+
+  /* ---------- GRID ---------- */
+  /* 2 colunas x 3 linhas, dentro das margens.
+     Linhas = Topo / Meio / Base (os 3 tipos de editorial). */
+  --grid-colunas: 2;
+  --grid-linhas: 3;
+  --grid-espaco: 30px; /* espaço entre células (provisório) */
+
+  /* ---------- FORMATOS ---------- */
+  --feed-largura: 1080px;
+  --feed-altura: 1350px;
+  --story-largura: 1080px;
+  --story-altura: 1920px;
+
+  /* ============================================================
+     FUNDO (peça livre). Herda cores, fonte e formatos acima.
+     ============================================================ */
+  /* Cores: fundo branco, texto preto (inverso do Editorial). */
+  --fundo-cor-fundo: var(--cor-branco);
+  --fundo-cor-texto: var(--cor-preto);
+
+  /* Margem da página e espaço entre módulos (fotos e textos). */
+  --fundo-margem: 30px;
+  --fundo-espaco: 20px;
+
+  /* Grid modular: 4 colunas x 6 linhas. Fotos e textos ocupam
+     retângulos de módulos inteiros (ex.: 2x3, 4x5).
+     Exceção: informações dos cantos ficam coladas na margem. */
+  --fundo-colunas: 4;
+  --fundo-linhas: 6;
+
+  /* Estilos de texto do Fundo */
+  --fundo-tipo-manchete: 46px;   /* frase de destaque, caixa baixa */
+  --fundo-tipo-corrido: 30px;    /* texto longo, caixa baixa */
+  --fundo-tipo-caixa: 30px;      /* frase média, caixa alta */
+  --fundo-tipo-rotulo: 26px;     /* nome sobre a foto, com seta ↙ */
+  --fundo-tipo-meta: 22px;       /* ano e local nos cantos, caixa alta */
+}

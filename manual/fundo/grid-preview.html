@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../tokens.css">
+<style>
+ body{margin:0;padding:40px;background:#ddd;display:flex;gap:40px}
+ .fundo{position:relative;width:1080px;height:1350px;background:#fff;font-family:var(--fonte)}
+ .g{position:absolute;inset:30px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(6,1fr);gap:20px}
+ .g i{background:#eee;outline:1px solid #ccc;position:relative}
+ .g i span{position:absolute;left:8px;top:6px;font-size:18px;color:#999}
+</style></head><body>
+<div class="fundo" id="g"><div class="g">
+<script>for(let r=1;r<=6;r++)for(let c=1;c<=4;c++)document.write('<i><span>'+r+'.'+c+'</span></i>')</script>
+</div></div></body></html>

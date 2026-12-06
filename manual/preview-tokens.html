@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Tadu · tokens</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  body{margin:0;padding:40px;background:#ddd;font-family:var(--fonte);display:flex;gap:40px;align-items:flex-start}
+  .arte{position:relative;background:#7a6a58;flex:none}
+  .feed{width:var(--feed-largura);height:var(--feed-altura)}
+  .story{width:var(--story-largura);height:var(--story-altura)}
+  .grid{position:absolute;inset:var(--margem);display:grid;
+    grid-template-columns:repeat(var(--grid-colunas),1fr);
+    grid-template-rows:repeat(var(--grid-linhas),1fr);gap:var(--grid-espaco)}
+  .story .grid{inset:var(--story-margem-topo) var(--margem) var(--story-margem-base)}
+  .story .amostra{bottom:var(--story-margem-base)}
+  .cel{outline:2px dashed rgba(255,255,255,.6);position:relative}
+  .cel span{position:absolute;top:10px;left:10px;color:#fff;font-size:24px;opacity:.7}
+  .titulo{font-size:var(--tipo-titulo);line-height:var(--entrelinha);text-transform:var(--fonte-caixa);
+    font-weight:var(--fonte-peso);color:var(--cor-branco);margin:0}
+  .assinatura{font-size:var(--tipo-assinatura);line-height:var(--entrelinha);text-transform:var(--fonte-caixa);
+    font-weight:var(--fonte-peso);color:var(--cor-branco);margin:0}
+  .amostra{position:absolute;left:var(--margem);right:var(--margem);bottom:var(--margem);
+    display:flex;justify-content:space-between;align-items:flex-end}
+  h2{font-size:14px;margin:0 0 8px}
+</style></head><body>
+<div><h2>Feed 1080×1350</h2>
+<div class="arte feed" id="feed">
+  <div class="grid">
+    <div class="cel"><span>topo</span></div><div class="cel"></div>
+    <div class="cel"><span>meio</span></div><div class="cel"></div>
+    <div class="cel"><span>base</span></div><div class="cel"></div>
+  </div>
+  <div class="amostra"><p class="titulo">Balcões<br>pela Tadu</p><p class="assinatura">Eleninha</p></div>
+</div></div>
+<div><h2>Story 1080×1920</h2>
+<div class="arte story" id="story">
+  <div class="grid">
+    <div class="cel"><span>topo</span></div><div class="cel"></div>
+    <div class="cel"><span>meio</span></div><div class="cel"></div>
+    <div class="cel"><span>base</span></div><div class="cel"></div>
+  </div>
+  <div class="amostra"><p class="titulo">Balcões<br>pela Tadu</p><p class="assinatura">Eleninha</p></div>
+</div></div>
+</body></html>

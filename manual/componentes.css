@@ -1,0 +1,53 @@
+/* ============================================================
+   TADU · COMPONENTES (v0)
+   Depende de tokens.css. A IA monta com estas peças, não desenha do zero.
+   Átomos: foto, titulo, assinatura
+   Molécula: bloco (titulo + assinatura opcional)
+   Organismo: arte (foto + grid + bloco)
+   ============================================================ */
+
+/* ---------- ORGANISMO: ARTE ----------
+   A peça inteira. Formato definido por .feed ou .story.
+   Posição do texto definida por .base, .topo ou .meio. */
+.arte{position:relative;overflow:hidden;flex:none;
+  background:var(--cor-preto);font-family:var(--fonte)}
+.arte.feed{width:var(--feed-largura);height:var(--feed-altura)}
+.arte.story{width:var(--story-largura);height:var(--story-altura)}
+
+/* ---------- ÁTOMO: FOTO ----------
+   Sempre ocupa a arte inteira (sangra até a borda), sem moldura.
+   Nada é desenhado por cima, além do texto. */
+.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* ---------- ESTRUTURA: GRID ----------
+   2 colunas x 3 linhas dentro das margens. Só o texto obedece ao grid. */
+.grid{position:absolute;inset:var(--margem);display:grid;
+  grid-template-columns:repeat(var(--grid-colunas),1fr);
+  grid-template-rows:repeat(var(--grid-linhas),1fr);gap:var(--grid-espaco)}
+.story .grid{inset:var(--story-margem-topo) var(--margem) var(--story-margem-base)}
+
+/* ---------- ÁTOMO: TITULO ----------
+   A frase da arte. Obrigatório. Ocupa até 2/3 da largura, alinhado à esquerda. */
+.titulo,.assinatura{margin:0;color:var(--cor-branco);font-weight:var(--fonte-peso);
+  text-transform:var(--fonte-caixa);line-height:var(--entrelinha)}
+.titulo{grid-column:1;font-size:var(--tipo-titulo)}
+
+/* ---------- ÁTOMO: ASSINATURA ----------
+   Nome do projeto/cliente. OPCIONAL: só quando o briefing indicar.
+   No 1/3 da direita, alinhada à direita, menor que o título. */
+.assinatura{grid-column:2;font-size:var(--tipo-assinatura);text-align:right}
+
+/* ---------- MOLÉCULA: BLOCO ----------
+   Título + assinatura, ocupando a largura do grid.
+   O título usa até 2/3 da linha; a assinatura fica no 1/3 restante, à direita. */
+.bloco{grid-column:1 / -1;display:grid;grid-template-columns:2fr 1fr;
+  column-gap:var(--grid-espaco)}
+
+/* ---------- POSIÇÕES (as 3 versões do Editorial) ---------- */
+/* BASE: linha 3, embaixo. Assinatura na última linha do título. */
+.base .bloco{grid-row:3;align-self:end;align-items:last baseline}
+/* TOPO: linha 1, em cima. Assinatura na primeira linha do título. */
+.topo .bloco{grid-row:1;align-self:start;align-items:first baseline}
+/* MEIO: centro vertical da peça. Assinatura na primeira linha.
+   Só texto curto. Uso raro. */
+.meio .bloco{grid-row:2;align-self:center;align-items:first baseline}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Tadu · Editorial</title>
+<link rel="stylesheet" href="../../manual/tokens.css">
+<link rel="stylesheet" href="../../manual/componentes.css">
+<style>body{margin:0}</style>
+</head><body>
+<!--
+  TEMPLATE EDITORIAL · o que a IA preenche:
+  1. FORMATO  → "feed" ou "story"
+  2. POSICAO  → "base", "topo" ou "meio" (meio: só texto curto, uso raro)
+  3. FOTO     → caminho da imagem
+  4. TITULO   → a frase (caixa alta é automática)
+  5. ASSINATURA → opcional; se o briefing não pedir, apague a linha inteira
+  Nada mais muda. Tamanhos, cores e margens vêm dos tokens.
+-->
+<div class="arte {{FORMATO}} {{POSICAO}}">
+  <img class="foto" src="{{FOTO}}" alt="">
+  <div class="grid">
+    <div class="bloco">
+      <p class="titulo">{{TITULO}}</p>
+      <p class="assinatura">{{ASSINATURA}}</p>
+    </div>
+  </div>
+</div>
+</body></html>

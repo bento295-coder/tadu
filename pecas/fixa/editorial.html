@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Tadu · Editorial · os 6 templates</title>
+<link rel="stylesheet" href="../../manual/tokens.css">
+<link rel="stylesheet" href="../../manual/componentes.css">
+<style>
+  /* só da prévia */
+  body{margin:0;padding:40px;background:#ddd;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
+  .guia{position:absolute;inset:var(--margem);display:grid;
+    grid-template-columns:repeat(var(--grid-colunas),1fr);
+    grid-template-rows:repeat(var(--grid-linhas),1fr);gap:var(--grid-espaco)}
+  .story .guia{inset:var(--story-margem-topo) var(--margem) var(--story-margem-base)}
+  .guia i{border:1px solid #333}
+</style></head><body>
+<div class="arte feed base" id="feed-base"><div class="guia"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="grid">
+    <div class="bloco">
+      <p class="titulo">Lorem ipsum dolor sit amet, consectetur</p>
+    </div>
+  </div>
+</div>
+<div class="arte feed topo" id="feed-topo"><div class="guia"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="grid">
+    <div class="bloco">
+      <p class="titulo">Lorem ipsum dolor sit amet, consectetur</p>
+      <p class="assinatura">Amet</p>
+    </div>
+  </div>
+</div>
+<div class="arte feed meio" id="feed-meio"><div class="guia"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="grid">
+    <div class="bloco">
+      <p class="titulo">Lorem ipsum<br>dolor sit</p>
+      <p class="assinatura">Amet</p>
+    </div>
+  </div>
+</div>
+<div class="arte story base" id="story-base"><div class="guia"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="grid">
+    <div class="bloco">
+      <p class="titulo">Lorem ipsum dolor sit amet, consectetur</p>
+    </div>
+  </div>
+</div>
+<div class="arte story topo" id="story-topo"><div class="guia"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="grid">
+    <div class="bloco">
+      <p class="titulo">Lorem ipsum dolor sit amet, consectetur</p>
+      <p class="assinatura">Amet</p>
+    </div>
+  </div>
+</div>
+<div class="arte story meio" id="story-meio"><div class="guia"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="grid">
+    <div class="bloco">
+      <p class="titulo">Lorem ipsum<br>dolor sit</p>
+      <p class="assinatura">Amet</p>
+    </div>
+  </div>
+</div>
+</body></html>

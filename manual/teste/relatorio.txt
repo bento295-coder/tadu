@@ -1,0 +1,35 @@
+
+A-certo (feed · base)
+  ✓ Título: cor #ffffff está na lista de tokens
+  ✓ Título: tamanho 56px dentro de 48–64px
+  ✓ Título: dentro da área segura (30/30/30/30)
+  ✓ Título: contraste 16.3:1 (mínimo 3:1)
+  ✓ Título: 2 linha(s), máximo 4 na posição base [provisório]
+  ✓ Assinatura: cor #ffffff está na lista de tokens
+  ✓ Assinatura: tamanho 44px dentro de 36–48px
+  ✓ Assinatura: dentro da área segura (30/30/30/30)
+  ✓ Assinatura: contraste 16.7:1 (mínimo 3:1)
+
+B-contraste (feed · topo)
+  ✓ Título: cor #ffffff está na lista de tokens
+  ✓ Título: tamanho 56px dentro de 48–64px
+  ✓ Título: dentro da área segura (30/30/30/30)
+  ✗ Título: contraste 1.2:1 (mínimo 3:1)
+  ✓ Título: 2 linha(s), máximo 4 na posição topo [provisório]
+
+C-linhas (story · meio)
+  ✓ Título: cor #ffffff está na lista de tokens
+  ✓ Título: tamanho 56px dentro de 48–64px
+  ✓ Título: dentro da área segura (240/30/80/30)
+  ✓ Título: contraste 12.4:1 (mínimo 3:1)
+  ✗ Título: 5 linha(s), máximo 2 na posição meio [provisório]
+
+D-tokens (feed · base)
+  ✗ Título: cor #eeeeee está na lista de tokens
+  ✗ Título: tamanho 80px dentro de 48–64px
+  ✓ Título: dentro da área segura (30/30/30/30)
+  ✓ Título: contraste 16.1:1 (mínimo 3:1)
+  ✓ Título: 2 linha(s), máximo 4 na posição base [provisório]
+
+4 FALHA(S)
+

@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<title>Tadu · componentes do Fundo</title>
+<link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../fundo.css">
+<style>
+ body{margin:0;background:#fff;font-family:var(--fonte)}
+ #folha{width:1080px;padding:60px;box-sizing:border-box}
+ h1{font-size:40px;margin:0 0 50px;text-transform:uppercase;font-weight:500}
+ .item{display:grid;grid-template-columns:260px 1fr;gap:30px;padding:30px 0;border-top:1px solid #000;align-items:start}
+ .rot{font-size:22px;text-transform:uppercase;line-height:1.2}
+ .rot small{display:block;font-size:16px;text-transform:none;color:#666;margin-top:8px}
+ .amostra{background:#f2f2f2;padding:24px}
+ .amostra p{margin:0}
+ .ph{background:repeating-linear-gradient(45deg,#000 0 14px,#fff 14px 16px);display:flex;align-items:center;justify-content:center}
+ .ph span{background:#000;color:#fff;padding:6px 12px;font-size:20px}
+ .mini{zoom:.42;position:relative}
+ .mini .modulos i{background:#f4f4f4}
+</style></head><body><div id="folha">
+<h1>Tadu · componentes do Fundo</h1>
+
+<div class="item"><div class="rot">Foto<small>Átomo. Bloco que ocupa módulos inteiros. Não sangra.</small></div>
+ <div class="ph" style="height:160px"><span>FOTO</span></div></div>
+
+<div class="item"><div class="rot">Manchete<small>Átomo. 46px, caixa baixa. Frase de destaque.</small></div>
+ <div class="amostra"><p class="manchete">O mercado central abriu as portas na rua mais legal do mundo.</p></div></div>
+
+<div class="item"><div class="rot">Corrido<small>Átomo. 30px, caixa baixa. Texto longo. 1º parágrafo pode ir em negrito.</small></div>
+ <div class="amostra"><div class="corrido"><p><b>O mercado central abriu as portas.</b></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p></div></div></div>
+
+<div class="item"><div class="rot">Caixa<small>Átomo. 30px, caixa alta. Frase média.</small></div>
+ <div class="amostra"><p class="caixa">O mercado central abriu as portas na rua mais legal do mundo.</p></div></div>
+
+<div class="item"><div class="rot">Rótulo<small>Átomo. 26px, caixa alta, seta ↙ automática.</small></div>
+ <div class="amostra"><div class="foto-rotulada" style="height:auto"><p class="rotulo">Suba</p></div></div></div>
+
+<div class="item"><div class="rot">Meta<small>Átomo. 22px, caixa alta. Ano e local.</small></div>
+ <div class="amostra"><p class="meta">2025</p></div></div>
+
+<div class="item"><div class="rot">Foto rotulada<small>Molécula. Rótulo + foto.</small></div>
+ <div class="amostra" style="height:300px;width:260px"><div class="foto-rotulada"><p class="rotulo">Suba</p><div class="foto ph"><span>FOTO</span></div></div></div></div>
+
+<div class="item"><div class="rot">Metas<small>Molécula. Ano à esquerda, local à direita. Fora do grid, na margem de cima ou de baixo.</small></div>
+ <div class="amostra" style="display:flex;justify-content:space-between"><p class="meta">2025</p><p class="meta">Rua do Senado — Rio de Janeiro</p></div></div>
+
+<div class="item"><div class="rot">Página<small>Organismo. Grid 4×6 + módulos + metas. Exemplo: 2 fotos empilhadas + texto à direita.</small></div>
+ <div class="mini"><div class="pagina feed com-metas-topo">
+   <div class="metas topo"><p class="meta"></p><p class="meta">Rua do Senado — Rio de Janeiro</p></div>
+   <div class="modulos">
+     <div class="modulo" style="grid-column:1/span 2;grid-row:1/span 3"><img class="foto" src="../../pecas/fixa/fotos/mc-05-corredor-mesas.jpg"></div>
+     <div class="modulo" style="grid-column:1/span 2;grid-row:4/span 3"><img class="foto" src="../../pecas/fixa/fotos/mc-06-banheiro.jpg"></div>
+     <div class="modulo embaixo corrido" style="grid-column:3/span 2;grid-row:4/span 3"><p>O mercado central abriu as portas na rua mais legal do mundo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p></div>
+   </div></div></div></div>
+</div></body></html>

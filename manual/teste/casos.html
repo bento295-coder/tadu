@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Tadu · casos de teste das checagens</title>
+<link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../componentes.css">
+<style>body{margin:0;padding:40px;background:#ddd;display:flex;gap:40px;align-items:flex-start}</style></head><body>
+
+<!-- A: deve passar -->
+<div class="arte feed base" id="A-certo"><img class="foto" src="foto-escura.svg" alt="">
+  <div class="grid"><div class="bloco"><p class="titulo">Balcões pela Tadu</p><p class="assinatura">Eleninha</p></div></div></div>
+
+<!-- B: texto branco em área clara -->
+<div class="arte feed topo" id="B-contraste"><img class="foto" src="foto-clara-topo.svg" alt="">
+  <div class="grid"><div class="bloco"><p class="titulo">Azulejos pela Tadu</p></div></div></div>
+
+<!-- C: texto longo demais para o Meio -->
+<div class="arte story meio" id="C-linhas"><img class="foto" src="foto-escura.svg" alt="">
+  <div class="grid"><div class="bloco"><p class="titulo">Um restaurante japonês com alma pesqueira e jeito carioca</p></div></div></div>
+
+<!-- D: cor e tamanho fora dos tokens -->
+<div class="arte feed base" id="D-tokens"><img class="foto" src="foto-escura.svg" alt="">
+  <div class="grid"><div class="bloco"><p class="titulo" style="font-size:80px;color:#eeeeee">O Rio de sempre</p></div></div></div>
+</body></html>

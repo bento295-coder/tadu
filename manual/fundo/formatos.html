@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<title>Tadu · formatos do Fundo</title>
+<link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../fundo.css">
+<style>
+ body{margin:0;padding:40px;background:#ddd;display:flex;gap:40px;align-items:flex-start}
+ .modulos i{background:#f2f2f2;outline:1px solid #ccc;position:relative}
+ .modulos i span{position:absolute;left:8px;top:6px;font-size:18px;color:#999}
+ .faixa{position:absolute;left:0;right:0;background:repeating-linear-gradient(45deg,transparent 0 12px,#e4e4e4 12px 14px)}
+ .cota{position:absolute;color:#888;font:500 22px var(--fonte);text-transform:uppercase}
+</style></head><body>
+<div class="pagina feed" id="feed">
+ <div class="modulos"><script>for(let r=1;r<=6;r++)for(let c=1;c<=4;c++)document.write('<i><span>'+r+'.'+c+'</span></i>')</script></div>
+ <span class="cota" style="top:4px;left:36px">30</span>
+</div>
+<div class="pagina story" id="story">
+ <div class="faixa" style="top:0;height:var(--story-margem-topo)"></div>
+ <div class="faixa" style="bottom:0;height:var(--story-margem-base)"></div>
+ <div class="modulos"><script>for(let r=1;r<=6;r++)for(let c=1;c<=4;c++)document.write('<i><span>'+r+'.'+c+'</span></i>')</script></div>
+ <span class="cota" style="top:105px;left:36px">240 · sem conteúdo</span>
+ <span class="cota" style="bottom:28px;left:36px">80 · sem conteúdo</span>
+</div>
+</body></html>

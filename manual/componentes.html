@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Tadu · componentes</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="componentes.css">
+<style>
+  body{margin:0;background:#fff;font-family:var(--fonte)}
+  #folha{width:1080px;padding:60px;box-sizing:border-box;background:#fff;color:#000}
+  h1{font-size:40px;margin:0 0 50px;text-transform:uppercase;font-weight:500}
+  .item{display:grid;grid-template-columns:260px 1fr;gap:30px;padding:30px 0;border-top:1px solid #000;align-items:start}
+  .rot{font-size:22px;text-transform:uppercase;line-height:1.2}
+  .rot small{display:block;font-size:16px;text-transform:none;color:#666;margin-top:8px}
+  .caixa{background:#000;padding:30px;position:relative}
+  .caixa .grid,.caixa .bloco{position:static;display:grid}
+  .foto-ph{height:200px;background:repeating-linear-gradient(45deg,#000 0 14px,#fff 14px 16px);
+    display:flex;align-items:center;justify-content:center}
+  .foto-ph span{background:#000;color:#fff;padding:6px 12px;font-size:20px}
+  .mini{display:flex;gap:20px}
+  .mini .arte{zoom:.19}
+  .mini .guia{position:absolute;inset:var(--margem);display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:var(--grid-espaco)}
+  .mini .guia i{border:3px solid #333}
+  .mini p.leg{font-size:16px;margin:6px 0 0;text-transform:uppercase}
+</style></head><body>
+<div id="folha">
+  <h1>Tadu · componentes do editorial</h1>
+
+  <div class="item"><div class="rot">Foto<small>Átomo. Obrigatória. Sangra até a borda, sem moldura.</small></div>
+    <div class="foto-ph"><span>FOTO</span></div></div>
+
+  <div class="item"><div class="rot">Título<small>Átomo. Obrigatório. Coluna 1. 48–64px, padrão 56.</small></div>
+    <div class="caixa"><div class="bloco"><p class="titulo">Lorem ipsum<br>dolor sit</p></div></div></div>
+
+  <div class="item"><div class="rot">Assinatura<small>Átomo. Opcional, só quando indicado. Coluna 2, à direita. 36–48px, padrão 44.</small></div>
+    <div class="caixa"><div class="bloco"><p class="assinatura">Amet</p></div></div></div>
+
+  <div class="item"><div class="rot">Bloco<small>Molécula. Título + assinatura (se houver).</small></div>
+    <div class="caixa"><div class="bloco" style="align-items:first baseline"><p class="titulo">Lorem ipsum<br>dolor sit</p><p class="assinatura">Amet</p></div></div></div>
+
+  <div class="item"><div class="rot">Arte<small>Organismo. Foto + grid + bloco. Três posições.</small></div>
+    <div class="mini">
+      <div><div class="arte feed base"><div class="guia"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="grid"><div class="bloco"><p class="titulo">Lorem ipsum<br>dolor sit</p></div></div></div><p class="leg">Base</p></div>
+      <div><div class="arte feed topo"><div class="guia"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="grid"><div class="bloco"><p class="titulo">Lorem ipsum<br>dolor sit</p></div></div></div><p class="leg">Topo</p></div>
+      <div><div class="arte feed meio"><div class="guia"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="grid"><div class="bloco"><p class="titulo">Lorem<br>ipsum</p><p class="assinatura">Amet</p></div></div></div><p class="leg">Meio</p></div>
+    </div></div>
+</div></body></html>
