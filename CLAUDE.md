@@ -84,3 +84,7 @@ Os testes até agora usaram **casos antigos** (Mercado Central). Próximos passo
 - Manual é **um documento só**, para humanos e máquina (seção de máquina no mesmo arquivo).
 - Fluxo: regras validadas → briefing guiado → peça → checagens.
 - Nada paramétrico por enquanto. Base: sistemas visuais flexíveis + atomic design.
+
+## Hot site (Vercel)
+
+`prototipos/hotsite-cru/` é publicado pela Vercel (Root Directory = essa pasta). Tudo que o site usa fica **dentro dela** (`assets/`); as prévias ficam em `previas/` e não sobem (`.vercelignore`). Peça nova no site: copiar o arquivo para `assets/posts/`, ligar no HTML, commit e push na `main`: a Vercel publica sozinha.
