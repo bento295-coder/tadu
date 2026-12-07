@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Tadu · Pela Tadu</title>
+<link rel="stylesheet" href="../../manual/tokens.css"><link rel="stylesheet" href="../../manual/pela-tadu.css">
+<style>body{margin:0}</style></head><body>
+<!-- Campos: formato, titulo, itens (nome + foto). A ordem dos itens é a ordem do vídeo.
+     ?passo=N na URL mostra o N-ésimo nome em destaque (começa em 0). -->
+<script type="application/json" id="dados">
+{"formato":"feed","titulo":"Bares pela Tadu",
+ "itens":[{"nome":"Brota","foto":"fotos/brota-01-casarao.jpg"},
+          {"nome":"Porta Vermelha","foto":"fotos/brota-02-porta-vermelha.jpg"}]}
+</script>
+<div class="quadro" id="quadro"><p class="titulo"></p><div class="baixo"><ul class="lista"></ul><div class="foto-slot"></div></div></div>
+<script>
+const d = JSON.parse(document.getElementById('dados').textContent);
+const passo = +(new URLSearchParams(location.search).get('passo') || 0);
+const q = document.getElementById('quadro'); q.classList.add(d.formato);
+const t = q.querySelector('.titulo'); t.textContent = d.titulo;
+// encaixar: reduz o título até caber numa linha entre as margens
+const larg = t.clientWidth; let fs = parseFloat(getComputedStyle(t).fontSize);
+t.style.width = 'max-content'; while (t.scrollWidth > larg && fs > 10) t.style.fontSize = (fs -= 1) + 'px'; t.style.width = '';
+q.querySelector('.lista').innerHTML = d.itens.map((it, i) => `<li class="${i === passo ? 'ativo' : ''}">${it.nome}</li>`).join('');
+const f = d.itens[passo].foto;
+q.querySelector('.foto-slot').outerHTML = f ? `<img class="foto" src="${f}" alt="">` : `<div class="foto"></div>`;
+</script></body></html>

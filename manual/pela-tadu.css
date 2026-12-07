@@ -25,3 +25,7 @@
 /* Foto: proporção 3:2, não sangra. */
 .quadro .foto{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:#E5E5E5}
 .story .foto{aspect-ratio:4/5}
+
+/* Story: título e lista respeitam as faixas protegidas do story. */
+.quadro.story .titulo{top:var(--story-margem-topo)}
+.quadro.story .baixo{bottom:var(--story-margem-base)}
