@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planejamento · Tadu · Estúdio CRU</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --preto:#1B1B1B; --branco:#FFFFFF; --fio:#E6E6E6;
+    --fonte:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    --margem:44px;
+    --tipo-mini:16px;      /* cabeçalho, "LEGENDA" */
+    --tipo-legenda:16px;
+    --miniatura:225px;     /* largura de cada post */
+    --espaco:15px;         /* entre posts */
+    --entre-grupos:220px;
+  }
+  body{font-family:var(--fonte);font-weight:500;line-height:1.2;color:var(--preto);background:var(--branco);
+    padding:var(--margem)}
+  a{color:inherit;text-decoration:none}
+
+  .cabecalho{display:grid;grid-template-columns:1fr auto 1fr;font-size:var(--tipo-mini);text-transform:uppercase}
+  .cabecalho :last-child{text-align:right}
+
+  .grupos{display:flex;flex-direction:column;gap:var(--entre-grupos);padding:var(--entre-grupos) 0 80px}
+  /* Um grupo = um projeto: legenda à esquerda (presa embaixo), miniaturas à direita. */
+  .grupo{display:flex;justify-content:space-between;align-items:flex-end;gap:60px}
+  .legenda{width:300px;flex-shrink:0;font-size:var(--tipo-legenda)}
+  .legenda h2{font-size:var(--tipo-mini);font-weight:500;text-transform:uppercase;margin-bottom:24px}
+  .legenda p{text-wrap:pretty}
+  .posts{display:flex;justify-content:flex-end;gap:var(--espaco)}
+  .posts>*{width:var(--miniatura);flex:none}
+  .post{width:var(--miniatura);aspect-ratio:4/5;object-fit:cover;display:block;background:var(--fio);
+    outline:1px solid var(--fio)}
+
+  /* ---------- MOB ---------- */
+  @media (max-width:700px){
+    :root{--margem:20px;--tipo-mini:11px;--tipo-legenda:13px;--espaco:6px;--entre-grupos:72px}
+    .cabecalho{grid-template-columns:1fr 1fr}
+    .cabecalho .meio{display:none}
+    .grupo{flex-direction:column-reverse;align-items:stretch;gap:20px}
+    .legenda{width:auto}
+    .legenda h2{margin-bottom:10px}
+    .posts{display:grid;grid-template-columns:repeat(3,1fr)}
+    .posts>*{width:auto}
+    .post{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<header class="cabecalho">
+  <a href="index.html">Estudio CRU © 2026</a>
+  <span class="meio">Feed [Instagram]</span>
+  <span>Tadu</span>
+</header>
+
+<main class="grupos">
+
+  <section class="grupo">
+    <div class="legenda">
+      <h2>Legenda</h2>
+      <p>São apenas 7 quartos, à beira mar na pequena vila de Jericoacoara, ao norte do Ceará. Nossa abordagem no projeto de arquitetura e interiores foi olhar ao redor e construir uma experiência de hospedagem conectada à natureza e à cultura regional. Além de aproximar paisagem e espaços internos, o hotel dispõe de experiências gastronômicas e culturais locais. O estereótipo de hospedagem tradicional dá lugar à ambiência acolhedora e genuína do “pé na areia”. Trouxemos Jeri para dentro do projeto.</p>
+    </div>
+    <div class="posts">
+      <img class="post" src="../../pecas/villa-mandi/1-editorial-feed.png" alt="Villa Mandí, editorial">
+      <img class="post" src="../../pecas/villa-mandi/2-fundo-feed.png" alt="Villa Mandí, fundo 2">
+      <img class="post" src="../../pecas/villa-mandi/3-fundo-feed.png" alt="Villa Mandí, fundo 3">
+    </div>
+  </section>
+
+  <section class="grupo">
+    <div class="legenda">
+      <h2>Legenda</h2>
+      <p>Legenda a definir.</p>
+    </div>
+    <div class="posts">
+      <img class="post" src="../../pecas/teste-chat/editorial-feed.png" alt="Casarão, editorial">
+      <img class="post" src="../../pecas/teste-chat/fundo-feed.png" alt="Bar de vinhos e chef, fundo">
+    </div>
+  </section>
+
+  <section class="grupo">
+    <div class="legenda">
+      <h2>Legenda</h2>
+      <p>Legenda a definir.</p>
+    </div>
+    <div class="posts">
+      <video class="post" src="../../pecas/pela-tadu/bares-pela-tadu-feed.mp4" autoplay muted loop playsinline></video>
+      <video class="post" src="../../pecas/pela-tadu/cafes-pela-tadu.mp4" autoplay muted loop playsinline></video>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
