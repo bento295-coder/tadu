@@ -1,19 +1,20 @@
 // TADU · gera o vídeo do Pela Tadu
-// Uso: node gerar.js <peca.html> [saida.mp4] [voltas=2]
-// Tira um quadro por nome em destaque e junta em mp4 (corte seco, --pela-tempo por nome).
+// Uso: node gerar.js <peca.html> [saida.mp4] [voltas=4]
+// Tira um quadro por nome em destaque e junta em mp4 (corte seco no tempo: --pela-bpm x --pela-batidas por nome).
 const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const fs = require('fs'), path = require('path'), os = require('os');
 (async () => {
   const peca = path.resolve(process.argv[2] || 'template.html');
   const saida = path.resolve(process.argv[3] || peca.replace(/\.html$/, '.mp4'));
-  const voltas = +(process.argv[4] || 2);
+  const voltas = +(process.argv[4] || 4);
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'pela-'));
   const b = await chromium.launch(); const p = await b.newPage({ deviceScaleFactor: 1 });
   await p.goto('file://' + peca);
   const { n, tempo } = await p.evaluate(() => ({
     n: JSON.parse(document.getElementById('dados').textContent).itens.length,
-    tempo: parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pela-tempo')) }));
+    tempo: (() => { const c = getComputedStyle(document.documentElement);
+      return 60 / parseFloat(c.getPropertyValue('--pela-bpm')) * parseFloat(c.getPropertyValue('--pela-batidas')); })() }));
   const quadros = [];
   for (let i = 0; i < n; i++) {
     await p.goto('file://' + peca + '?passo=' + i); await p.waitForLoadState('networkidle');

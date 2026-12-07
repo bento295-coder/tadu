@@ -94,5 +94,6 @@
   --pela-tipo-titulo-max: 160px; /* título em uma linha, ajustado para ocupar a largura toda (até este máximo) */
   --pela-tipo-nome: 56px;        /* lista de nomes, caixa alta */
   --pela-espaco-lista: 28px;     /* da lista até a foto */
-  --pela-tempo: 1.5s;            /* quanto cada nome fica em destaque */
+  --pela-bpm: 120;               /* andamento da animação */
+  --pela-batidas: 1;             /* batidas por nome em destaque (120bpm x 1 = 0,5s) */
 }
