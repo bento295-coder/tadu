@@ -33,5 +33,5 @@
 - [x] Template v0 (feed) + gerador de mp4, teste com Cafés pela Tadu
 - [ ] Foto do KIO (no teste está como bloco cinza)
 - [x] Versão story (título e lista nas faixas protegidas, foto 4:5)
-- [x] Ritmo: 98bpm, 1 batida (0,61s) por nome, corte seco, 4 voltas
+- [x] Ritmo: 60bpm, 1 batida (1s) por nome, corte seco, 4 voltas
 - [ ] Regras e checagens
