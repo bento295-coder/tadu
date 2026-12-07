@@ -38,6 +38,13 @@ const LIMITES = {
       const story = a.classList.contains('story');
       const pos = ['base', 'topo', 'meio'].find(c => a.classList.contains(c));
       const m = { t: story ? tok.sTopo : tok.margem, b: story ? tok.sBase : tok.margem, l: tok.margem, r: tok.margem };
+      const viuva = el => { // última linha com uma palavra só
+        const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), tops = []; let n;
+        while ((n = w.nextNode())) { const re = /\S+/g; let m;
+          while ((m = re.exec(n.data))) { const r = document.createRange(); r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
+            const rc = r.getClientRects(); if (rc.length) tops.push(Math.round(rc[rc.length - 1].top)); } }
+        if (new Set(tops).size < 2) return false;
+        const ult = tops[tops.length - 1]; return tops.filter(t => Math.abs(t - ult) < 2).length === 1; };
       const textos = [...a.querySelectorAll('.titulo,.assinatura')].map(el => {
         const s = getComputedStyle(el), r = el.getBoundingClientRect();
         const lh = parseFloat(s.fontSize) * parseFloat(s.lineHeight) / (s.lineHeight.endsWith('px') ? parseFloat(s.fontSize) : 1);
@@ -45,7 +52,7 @@ const LIMITES = {
         const linhas = new Set([...range.getClientRects()].map(q => Math.round(q.top))).size;
         return {
           tipo: el.classList.contains('titulo') ? 'titulo' : 'assinatura',
-          tamanho: parseFloat(s.fontSize), cor: hex(s.color), linhas,
+          tamanho: parseFloat(s.fontSize), cor: hex(s.color), linhas, viuva: viuva(el),
           caixa: { x: r.left - ra.left, y: r.top - ra.top, w: r.width, h: r.height },
         };
       });
@@ -89,6 +96,7 @@ const LIMITES = {
       const c = t.caixa;
       const dentro = c.x >= a.m.l - 1 && c.y >= a.m.t - 1 && c.x + c.w <= a.w - a.m.r + 1 && c.y + c.h <= a.h - a.m.b + 1;
       ok(dentro, `${nome}: dentro da área segura (${a.m.t}/${a.m.r}/${a.m.b}/${a.m.l})`);
+      ok(!t.viuva, `${nome}: sem viúva (palavra sozinha na última linha)`);
       ok(t.contraste >= LIMITES.contrasteMin, `${nome}: contraste ${t.contraste.toFixed(1)}:1 (mínimo ${LIMITES.contrasteMin}:1)`);
       if (t.tipo === 'titulo') {
         const max = LIMITES.linhas[a.pos];

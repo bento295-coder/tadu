@@ -29,7 +29,7 @@
 .pagina .foto{display:block;width:100%;height:100%;object-fit:cover}
 
 /* ---------- ÁTOMOS: TEXTOS ---------- */
-.pagina p{margin:0}
+.pagina p{margin:0;text-wrap:pretty} /* evita viúva no fim do parágrafo */
 .pagina p+p{margin-top:1em}
 .manchete{font-size:var(--fundo-tipo-manchete);line-height:1.05;letter-spacing:-.01em}
 .corrido {font-size:var(--fundo-tipo-corrido);line-height:1.15}

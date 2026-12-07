@@ -27,6 +27,8 @@ Depende de: `tokens.css`, `componentes.css`, `pecas/fixa/template.html`.
 
 **Contraste, em qualquer posição:** o texto é branco e precisa de fundo escuro ou médio na área escolhida. Se a área for clara demais, tentar outra posição. Se nenhuma servir, avisar em vez de forçar.
 
+**Quebra de linha:** o título usa quebra **equilibrada** (`text-wrap: balance`). **Nunca deixar viúva** (uma palavra sozinha na última linha). A checagem confere.
+
 ---
 
 ## Seção de máquina
@@ -82,6 +84,7 @@ As páginas do Fundo são **parecidas entre si** (mesmo fundo, mesma tipografia,
 - O **espaço branco faz parte** da composição: nenhuma página é preenchida inteira.
 - **Metas** (ano, local) ficam coladas na margem, fora do grid, do lado **oposto à foto principal**.
 - Estilos de texto conforme o tamanho do conteúdo: só metas, frase (caixa ou manchete), texto longo (corrido).
+- Quebra de linha **pretty** (`text-wrap: pretty`) em todos os textos. **Nunca deixar viúva** (uma palavra sozinha na última linha). A checagem confere.
 
 ## O que fica livre
 

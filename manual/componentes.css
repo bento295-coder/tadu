@@ -30,7 +30,7 @@
    A frase da arte. Obrigatório. Ocupa até 2/3 da largura, alinhado à esquerda. */
 .titulo,.assinatura{margin:0;color:var(--cor-branco);font-weight:var(--fonte-peso);
   text-transform:var(--fonte-caixa);line-height:var(--entrelinha)}
-.titulo{grid-column:1;font-size:var(--tipo-titulo)}
+.titulo{grid-column:1;font-size:var(--tipo-titulo);text-wrap:balance} /* linhas equilibradas */
 
 /* ---------- ÁTOMO: ASSINATURA ----------
    Nome do projeto/cliente. OPCIONAL: só quando o briefing indicar.

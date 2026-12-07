@@ -41,6 +41,15 @@ const LIMITES = {
       rows.reduce((y, h) => { lIni.push(y); lFim.push(y + h); return y + h + rgap; }, gr.y);
       const naLinha = (val, arr) => arr.some(a => perto(a, val));
 
+      const viuva = el => { // última linha com uma palavra só
+        const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), tops = []; let n;
+        while ((n = w.nextNode())) { const re = /\S+/g; let m;
+          while ((m = re.exec(n.data))) { const r = document.createRange(); r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
+            const rc = r.getClientRects(); if (rc.length) tops.push(Math.round(rc[rc.length - 1].top)); } }
+        if (new Set(tops).size < 2) return false;
+        const ult = tops[tops.length - 1]; return tops.filter(t => Math.abs(t - ult) < 2).length === 1; };
+      const viuvas = [...pg.querySelectorAll('.modulo p')].filter(viuva).map(el => el.textContent.trim().split(/\s+/).pop());
+
       // módulos
       const mods = [...pg.querySelectorAll('.modulo')].map(el => {
         const r = rel(el.getBoundingClientRect());
@@ -78,7 +87,7 @@ const LIMITES = {
       return {
         id: pg.id || 'pagina-' + (i + 1), story, W: P.width, H: P.height, m,
         fundo: hex(getComputedStyle(pg).backgroundColor), cores,
-        mods, textos, metas, itens, principal: fotos[0] ? fotos[0].r : null,
+        mods, textos, metas, itens, viuvas, principal: fotos[0] ? fotos[0].r : null,
         exploratoria: pg.hasAttribute('data-exploratoria'),
         assinatura: mods.map(x => x.tipo + '@' + x.celula).sort().join('|') + '|metas:' + [...new Set(metas.map(x => x.lado))].join(','),
       };
@@ -95,6 +104,7 @@ const LIMITES = {
     ok(!corErr.length, corErr.length ? `Cor do texto fora dos tokens: ${[...new Set(corErr.map(t => t.cor))].join(', ')}` : 'Texto preto');
     const tamErr = a.textos.filter(t => Math.abs(t.tamanho - t.esperado) > 0.5);
     ok(!tamErr.length, tamErr.length ? 'Tamanho fora do token: ' + tamErr.map(t => `${t.cls} ${t.tamanho}px (deveria ${t.esperado}px)`).join(', ') : 'Tamanhos de texto conforme os tokens');
+    ok(!a.viuvas.length, a.viuvas.length ? `Viúva (palavra sozinha na última linha): ${a.viuvas.join(', ')}` : 'Sem viúvas');
     const fora = a.itens.filter(r => r.x < a.m.l - 1 || r.y < a.m.t - 1 || r.x2 > a.W - a.m.r + 1 || r.y2 > a.H - a.m.b + 1);
     ok(!fora.length, `Tudo dentro da área segura (${a.m.t}/${a.m.r}/${a.m.b}/${a.m.l})`);
     const desal = a.mods.filter(x => !x.alinhado);
