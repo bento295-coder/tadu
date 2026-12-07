@@ -21,10 +21,10 @@
   --fonte-caixa: uppercase;
 
   /* Título: a frase principal da arte (ex.: "BALCÕES PELA TADU").
-     Faixa permitida: 60 a 76px. Padrão 68px. */
-  --tipo-titulo-min: 60px;
-  --tipo-titulo-max: 76px;
-  --tipo-titulo: 68px;
+     Faixa permitida: 36 a 52px. Padrão 44px. */
+  --tipo-titulo-min: 36px;
+  --tipo-titulo-max: 52px;
+  --tipo-titulo: 44px;
 
   /* Assinatura: nome do projeto/cliente (ex.: "ELENINHA").
      Faixa permitida: 44 a 60px. Padrão 52px.
