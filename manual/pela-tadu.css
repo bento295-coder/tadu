@@ -1,0 +1,27 @@
+/* ============================================================
+   TADU · COMPONENTES DO PELA TADU (v0)
+   Depende de tokens.css. Peça animada: cada passo destaca um nome
+   e mostra a foto dele. O vídeo é gerado por pecas/pela-tadu/gerar.js.
+   Átomos: titulo, nome, foto · Molécula: lista · Organismo: quadro
+   ============================================================ */
+.quadro{position:relative;overflow:hidden;flex:none;
+  background:var(--pela-cor-fundo);color:var(--pela-cor-texto);
+  font-family:var(--fonte);font-weight:var(--fonte-peso);text-transform:uppercase}
+.quadro.feed{width:var(--feed-largura);height:var(--feed-altura)}
+.quadro.story{width:var(--story-largura);height:var(--story-altura)}
+
+/* Título: fixo no topo, uma linha, ocupando a largura entre as margens.
+   O tamanho é ajustado pelo template (encaixar), com teto no token. */
+.quadro .titulo{position:absolute;top:var(--pela-margem);left:var(--pela-margem);right:var(--pela-margem);
+  margin:0;font-size:var(--pela-tipo-titulo-max);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+
+/* Parte de baixo: lista + foto, presa à margem de baixo. */
+.quadro .baixo{position:absolute;left:var(--pela-margem);right:var(--pela-margem);bottom:var(--pela-margem);
+  display:flex;flex-direction:column;gap:var(--pela-espaco-lista)}
+.quadro .lista{list-style:none;margin:0;padding:0;font-size:var(--pela-tipo-nome);line-height:1}
+.quadro .lista li{color:var(--pela-cor-inativo)}
+.quadro .lista li.ativo{color:var(--pela-cor-texto)}
+
+/* Foto: proporção 3:2, não sangra. */
+.quadro .foto{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:#E5E5E5}
+.story .foto{aspect-ratio:4/5}

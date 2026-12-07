@@ -28,3 +28,10 @@
 - [x] Fundo, a peça livre (etapa 5): primeira produção com briefing completo. *Base pronta: tokens, componentes, formatos, regras, checagens e briefing.*
 - [x] Comparar Editorial e Fundo (etapa 6). Ver `comparacao.md`.
 - [ ] Avaliação do diretor de arte: sequência do Fundo e páginas exploratórias (1 e 3).
+
+## Pela Tadu (peça animada)
+- [x] Template v0 (feed) + gerador de mp4, teste com Cafés pela Tadu
+- [ ] Foto do KIO (no teste está como bloco cinza)
+- [ ] Versão story
+- [ ] Ritmo: 1,5s por nome, corte seco, 2 voltas (provisório)
+- [ ] Regras e checagens

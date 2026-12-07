@@ -81,4 +81,18 @@
   --fundo-tipo-caixa: 30px;      /* frase média, caixa alta */
   --fundo-tipo-rotulo: 26px;     /* nome sobre a foto, com seta ↙ */
   --fundo-tipo-meta: 22px;       /* ano e local nos cantos, caixa alta */
+
+  /* ============================================================
+     PELA TADU (peça animada, vira mp4). Herda cores, fonte e formatos.
+     Título fixo no topo, lista de nomes, foto embaixo.
+     A cada passo: troca o nome em destaque e troca a foto.
+     ============================================================ */
+  --pela-cor-fundo: var(--cor-branco);
+  --pela-cor-texto: var(--cor-preto);
+  --pela-cor-inativo: #CCCCCC;   /* nomes fora de destaque (cinza claro) */
+  --pela-margem: 60px;
+  --pela-tipo-titulo-max: 160px; /* título em uma linha, ajustado para ocupar a largura toda (até este máximo) */
+  --pela-tipo-nome: 56px;        /* lista de nomes, caixa alta */
+  --pela-espaco-lista: 28px;     /* da lista até a foto */
+  --pela-tempo: 1.5s;            /* quanto cada nome fica em destaque */
 }

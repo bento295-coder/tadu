@@ -34,6 +34,8 @@ Regras-chave já validadas:
 - No Fundo, páginas vizinhas **não repetem disposição**; disposições novas são permitidas e marcadas como **exploratórias**.
 - **Ordem das fotos** = número no nome do arquivo (`01-`, `02-`…). A `01` é a capa.
 
+**Pela Tadu** (3ª peça, animada): título fixo ("CAFÉS PELA TADU"), lista de nomes e foto. A cada passo troca o nome em destaque e a foto. Sai em mp4.
+
 ## Estrutura
 
 ```
@@ -41,6 +43,7 @@ manual/
   tokens.css          tokens das duas peças (valor + sentido)
   componentes.css     componentes do Editorial
   fundo.css           componentes do Fundo
+  pela-tadu.css       componentes do Pela Tadu (peça animada)
   regras.md           regras (humano + seção de máquina) das duas peças
   checar.js           checagens do Editorial
   checar-fundo.js     checagens do Fundo
@@ -50,6 +53,7 @@ briefing/
   briefing-fundo.md   perguntas do Fundo
 pecas/fixa/           Editorial: template.html, editorial.html, posts de teste, fotos/
 pecas/livre/          Fundo: testes e sequências
+pecas/pela-tadu/      Pela Tadu: template.html + gerar.js (vira mp4)
 checklist.md          decisões em aberto e tarefas
 ```
 
@@ -58,6 +62,7 @@ checklist.md          decisões em aberto e tarefas
 ```bash
 node manual/checar.js <peca.html> --assinatura=sim|nao --meio-recente=sim|nao
 node manual/checar-fundo.js <sequencia.html>
+node pecas/pela-tadu/gerar.js <peca.html> [saida.mp4] [voltas]
 ```
 
 Para gerar as bonecas: Playwright (`require('playwright')`), screenshot de cada `.arte` / `.pagina` com `deviceScaleFactor: 1`.
