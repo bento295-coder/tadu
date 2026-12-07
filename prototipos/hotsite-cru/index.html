@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nome do projeto · Estúdio CRU</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --preto:#1B1B1B; --branco:#FFFFFF;
+    --fonte:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    --margem:44px;
+    --tipo-mini:13px;      /* copyright, rodapé */
+    --tipo-capa:72px;      /* nome do projeto */
+    --tipo-secao:46px;     /* PLANEJAMENTO, RELATÓRIOS */
+    --tipo-corpo:26px;
+    --transicao:900ms cubic-bezier(.7,0,.2,1);
+  }
+  html,body{height:100%;overflow:hidden}
+  body{font-family:var(--fonte);font-weight:500;line-height:1.2;color:var(--preto);background:var(--branco)}
+
+  /* ---------- INTERIOR (fica por baixo da capa) ---------- */
+  .interior{position:fixed;inset:0;overflow-y:auto;background:var(--branco);
+    padding:var(--margem);display:flex;flex-direction:column;gap:96px}
+  .topo{display:flex;justify-content:space-between;align-items:center}
+  .menu{display:none;width:28px;height:20px;flex-direction:column;justify-content:space-between}
+  .menu i{display:block;height:2px;background:var(--preto)}
+  .marca-topo{display:none}
+  .secoes{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1440px}
+  .secao h2{font-size:var(--tipo-secao);font-weight:500;text-transform:uppercase;line-height:1.1;margin-bottom:16px}
+  .secao p{font-size:var(--tipo-corpo);text-wrap:pretty;margin-bottom:28px}
+  .botao{display:inline-block;background:var(--preto);color:var(--branco);text-decoration:none;
+    font-size:var(--tipo-corpo);padding:8px 16px}
+  .rodape{margin-top:auto;display:flex;align-items:flex-end;gap:80px;font-size:var(--tipo-mini)}
+  .rodape .marca{margin-left:auto}
+  .mini{font-size:var(--tipo-mini);text-transform:uppercase}
+
+  /* ---------- CAPA (cobre tudo; sobe e sai) ---------- */
+  .capa{position:fixed;inset:0;z-index:2;background:var(--preto);color:var(--branco);
+    padding:var(--margem);display:flex;flex-direction:column;cursor:pointer;
+    transition:transform var(--transicao)}
+  .capa.fora{transform:translateY(-100%)}
+  .capa h1{font-size:var(--tipo-capa);font-weight:500;text-transform:uppercase;line-height:1;margin-top:40px}
+  .capa .rodape{color:var(--branco)}
+  .marca svg{display:block;fill:currentColor}
+
+  /* ---------- MOB ---------- */
+  @media (max-width:700px){
+    :root{--margem:20px;--tipo-mini:9px;--tipo-capa:38px;--tipo-secao:24px;--tipo-corpo:15px}
+    .interior{gap:48px}
+    .interior .copyright{display:none}
+    .marca-topo,.menu{display:flex}
+    .secoes{grid-template-columns:1fr;gap:40px}
+    .secao p{margin-bottom:14px}
+    .botao{padding:6px 12px}
+    .rodape{gap:0;justify-content:space-between}
+    .rodape .marca{display:none}
+  }
+</style>
+</head>
+<body>
+
+<main class="interior" id="interior">
+  <header class="topo">
+    <p class="mini copyright">(C) Estudiocru, 2014—2026. Todos os direitos reservados.</p>
+    <div class="marca marca-topo" data-marca="1.3"></div>
+    <div class="menu" aria-label="Menu"><i></i><i></i><i></i></div>
+  </header>
+  <div class="secoes">
+    <section class="secao">
+      <h2>Planejamento</h2>
+      <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
+      <a class="botao" href="#">Entrar</a>
+    </section>
+    <section class="secao">
+      <h2>Relatórios</h2>
+      <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
+      <a class="botao" href="#">Entrar</a>
+    </section>
+  </div>
+  <footer class="rodape">
+    <p>Travessa Eurícles de Matos, 27<br>Laranjeiras. Rio de Janeiro. Brasil.</p>
+    <p>contato@estudiocru.com<br>+55 (21) 966 396 226</p>
+    <p>estudiocru.com<br>@estudiocru</p>
+    <div class="marca" data-marca="2"></div>
+  </footer>
+</main>
+
+<section class="capa" id="capa" aria-label="Capa. Role, arraste ou clique para entrar.">
+  <p class="mini">(C) Estudiocru, 2014—2026. Todos os direitos reservados.</p>
+  <h1>Nome do<br>projeto</h1>
+  <footer class="rodape">
+    <p>Travessa Eurícles de Matos, 27<br>Laranjeiras. Rio de Janeiro. Brasil.</p>
+    <p>contato@estudiocru.com<br>+55 (21) 966 396 226</p>
+    <p>estudiocru.com<br>@estudiocru</p>
+    <div class="marca" data-marca="2"></div>
+  </footer>
+</section>
+
+<script>
+/* Marca: "estudio cru" em braille, desenhada em pontos. */
+const BRAILLE={e:[1,5],s:[2,3,4],t:[2,3,4,5],u:[1,3,6],d:[1,4,5],i:[2,4],o:[1,3,5],c:[1,4],r:[1,2,3,5]};
+function marca(escala){
+  const passo=4*escala, celula=12*escala, espaco=12*escala, r=1*escala;
+  let x=0, pontos='';
+  for(const ch of 'estudio cru'){
+    if(ch===' '){x+=espaco;continue}
+    for(const d of BRAILLE[ch]){
+      const col=d<=3?0:1, lin=(d-1)%3;
+      pontos+=`<circle cx="${x+col*passo+r}" cy="${lin*passo+r}" r="${r}"/>`;
+    }
+    x+=celula;
+  }
+  return `<svg width="${x}" height="${2*passo+2*r}" aria-label="Estúdio CRU">${pontos}</svg>`;
+}
+document.querySelectorAll('[data-marca]').forEach(el=>el.innerHTML=marca(+el.dataset.marca));
+
+/* Capa sai ao rolar para baixo, arrastar para cima, clicar ou apertar ↓ / espaço. */
+const capa=document.getElementById('capa'), interior=document.getElementById('interior');
+const sair=()=>capa.classList.add('fora');
+const voltar=()=>capa.classList.remove('fora');
+capa.addEventListener('click',sair);
+addEventListener('wheel',e=>{
+  if(!capa.classList.contains('fora') && e.deltaY>0) sair();
+  else if(capa.classList.contains('fora') && e.deltaY<0 && interior.scrollTop===0) voltar();
+},{passive:true});
+let y0=null;
+addEventListener('touchstart',e=>y0=e.touches[0].clientY,{passive:true});
+addEventListener('touchend',e=>{
+  if(y0===null) return; const dy=y0-e.changedTouches[0].clientY; y0=null;
+  if(dy>40 && !capa.classList.contains('fora')) sair();
+  else if(dy<-40 && capa.classList.contains('fora') && interior.scrollTop===0) voltar();
+},{passive:true});
+addEventListener('keydown',e=>{if(['ArrowDown',' ','PageDown','Enter'].includes(e.key)) sair()});
+</script>
+</body>
+</html>
