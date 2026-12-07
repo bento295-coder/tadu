@@ -17,7 +17,7 @@ const fs = require('fs'), path = require('path'), os = require('os');
       return 60 / parseFloat(c.getPropertyValue('--pela-bpm')) * parseFloat(c.getPropertyValue('--pela-batidas')); })() }));
   const quadros = [];
   for (let i = 0; i < n; i++) {
-    await p.goto('file://' + peca + '?passo=' + i); await p.waitForLoadState('networkidle');
+    await p.goto('file://' + peca + '?passo=' + i); await p.waitForLoadState('networkidle'); await p.evaluate(() => document.fonts.ready);
     const f = path.join(tmp, `q${i}.png`); await (await p.$('.quadro')).screenshot({ path: f }); quadros.push(f);
   }
   await b.close();

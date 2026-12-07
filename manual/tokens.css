@@ -3,6 +3,9 @@
    Cada token: valor + sentido. Fonte única para humanos e IA.
    ============================================================ */
 
+/* Fonte oficial da Tadu: Saans Medium (Displaay). Arquivo em manual/fontes/. */
+@font-face{font-family:"Saans";src:url("fontes/SaansMedium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:block}
+
 :root {
   /* ---------- COR ---------- */
   /* Preto absoluto. Fundo de pranchas e texto sobre foto clara.
@@ -14,9 +17,9 @@
   --cor-branco: #FFFFFF;
 
   /* ---------- TIPOGRAFIA ---------- */
-  /* Fonte única. Provisória até termos a fonte oficial da Tadu.
+  /* Fonte única: Saans Medium (oficial). Helvetica só como reserva.
      Sempre em caixa alta nos editoriais. */
-  --fonte: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --fonte: "Saans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --fonte-peso: 500;
   --fonte-caixa: uppercase;
 
@@ -33,8 +36,8 @@
   --tipo-assinatura-max: 60px;
   --tipo-assinatura: 52px;
 
-  /* Entrelinha fechada: as linhas quase se tocam, como nas referências. */
-  --entrelinha: 0.95;
+  /* Entrelinha: 120% em todos os textos das três peças. */
+  --entrelinha: 1.2;
 
   /* ---------- ESPAÇO ---------- */
   /* Margem: distância mínima de qualquer texto até a borda da arte. */

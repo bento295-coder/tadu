@@ -31,12 +31,12 @@
 /* ---------- ÁTOMOS: TEXTOS ---------- */
 .pagina p{margin:0;text-wrap:pretty} /* evita viúva no fim do parágrafo */
 .pagina p+p{margin-top:1em}
-.manchete{font-size:var(--fundo-tipo-manchete);line-height:1.05;letter-spacing:-.01em}
-.corrido {font-size:var(--fundo-tipo-corrido);line-height:1.15}
+.manchete{font-size:var(--fundo-tipo-manchete);line-height:var(--entrelinha);letter-spacing:-.01em}
+.corrido {font-size:var(--fundo-tipo-corrido);line-height:var(--entrelinha)}
 .corrido b{font-weight:700}
-.caixa   {font-size:var(--fundo-tipo-caixa);line-height:1.08;text-transform:uppercase}
-.rotulo  {font-size:var(--fundo-tipo-rotulo);line-height:1;text-transform:uppercase}
-.meta    {font-size:var(--fundo-tipo-meta);line-height:1;text-transform:uppercase}
+.caixa   {font-size:var(--fundo-tipo-caixa);line-height:var(--entrelinha);text-transform:uppercase}
+.rotulo  {font-size:var(--fundo-tipo-rotulo);line-height:var(--entrelinha);text-transform:uppercase}
+.meta    {font-size:var(--fundo-tipo-meta);line-height:var(--entrelinha);text-transform:uppercase}
 
 /* ---------- MOLÉCULA: FOTO ROTULADA ----------
    Rótulo com seta ↙ logo acima da foto, alinhado à esquerda. */

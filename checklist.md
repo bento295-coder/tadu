@@ -3,7 +3,7 @@
 ## Decisões em aberto
 
 - [ ] **Máximo de linhas por versão.** Proposta: Base e Topo até 4, Meio até 2. Se passar, a IA pede texto mais curto (não diminui a fonte).
-- [ ] **Fonte oficial da Tadu.** Hoje: Helvetica (provisória).
+- [x] **Fonte oficial da Tadu.** Saans Medium (manual/fontes/), entrelinha 120%.
 - [ ] **Espaço entre células do grid.** Hoje: 30px (provisório).
 - [x] **Fundo (peça livre, antes chamada Arte):** composição livre por princípios, sem tabela fixa de layouts. Ver `manual/regras.md`.
 - [ ] **Critério de conteúdo na escolha da posição** (ex.: alguma série sempre na Base). Fica para depois.

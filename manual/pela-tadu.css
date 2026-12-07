@@ -13,12 +13,12 @@
 /* Título: fixo no topo, uma linha, ocupando a largura entre as margens.
    O tamanho é ajustado pelo template (encaixar), com teto no token. */
 .quadro .titulo{position:absolute;top:var(--pela-margem);left:var(--pela-margem);right:var(--pela-margem);
-  margin:0;font-size:var(--pela-tipo-titulo-max);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+  margin:0;font-size:var(--pela-tipo-titulo-max);line-height:var(--entrelinha);letter-spacing:-.02em;white-space:nowrap}
 
 /* Parte de baixo: lista + foto, presa à margem de baixo. */
 .quadro .baixo{position:absolute;left:var(--pela-margem);right:var(--pela-margem);bottom:var(--pela-margem);
   display:flex;flex-direction:column;gap:var(--pela-espaco-lista)}
-.quadro .lista{list-style:none;margin:0;padding:0;font-size:var(--pela-tipo-nome);line-height:1}
+.quadro .lista{list-style:none;margin:0;padding:0;font-size:var(--pela-tipo-nome);line-height:var(--entrelinha)}
 .quadro .lista li{color:var(--pela-cor-inativo)}
 .quadro .lista li.ativo{color:var(--pela-cor-texto)}
 
