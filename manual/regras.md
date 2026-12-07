@@ -63,6 +63,9 @@ editorial:
   assinatura:
     obrigatoria: false
     usar_so_se: briefing.assinatura_informada
+  texto:
+    quebra_de_linha: balance
+    viuva: proibida
 ```
 
 ---
@@ -116,6 +119,13 @@ fundo:
     - disposicoes_novas: {permitido: true, marcar_como: exploratoria}
   sequencia:
     vizinhas_nao_repetem_disposicao: true
-    mudar_pelo_menos_um: [numero_de_fotos, posicao_foto_principal, escala, posicao_do_texto]
+    mudar_pelo_menos_um:
+      - numero_de_fotos
+      - posicao_foto_principal
+      - escala
+      - posicao_do_texto
   referencias: exemplos_nao_limites
+  texto:
+    quebra_de_linha: pretty
+    viuva: proibida
 ```
