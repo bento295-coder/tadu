@@ -14,7 +14,7 @@ Ideia de uso: o pedido é feito no chat com o Claude, ele produz a peça, coloca
 | Interior (PLANEJAMENTO / RELATÓRIOS) | ✓ pronto, textos em lorem ipsum |
 | Página Planejamento | ✓ pronta (web e mobile) |
 | Página Relatórios | a fazer (há referência, ver abaixo) |
-| Publicação na Vercel | pasta preparada; falta ligar o projeto na Vercel |
+| Publicação na Vercel | ✓ no ar: projeto `tadu-hotsite-cru` (conta bento24) |
 
 ---
 
@@ -148,7 +148,7 @@ Ficam em `previas/`: `web-` (1440 px de largura) e `mob-` (390 px), uma por esta
 
 ## Pendências
 
-- [ ] Ligar o projeto na Vercel e anotar o link aqui.
+- [x] Ligar o projeto na Vercel (projeto `tadu-hotsite-cru`; link provável: https://tadu-hotsite-cru.vercel.app, confirmar).
 - [ ] Página Relatórios.
 - [ ] Ligar o "Entrar" de Relatórios.
 - [ ] Trocar o lorem ipsum do interior pelos textos reais.
