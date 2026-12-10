@@ -35,3 +35,16 @@
 - [x] Versão story (título e lista nas faixas protegidas, foto 4:5)
 - [x] Ritmo: 60bpm, 1 batida (1s) por nome, corte seco, 4 voltas
 - [ ] Regras e checagens
+
+## Registros estéticos (ideia do Bento, 10/12)
+Dar **nome semântico** a conjuntos de regras estéticas, com templates separados por registro. Ex.:
+- **Conservador:** formato mais normal (o Editorial e o Fundo de hoje).
+- **Arrojado:** proposta mais maluca. Primeiro teste em `pecas/teste-drive/arrojado.html` (fotos 03 e 06), com 3 licenças: foto sangra em até 2 lados, tipo gigante (330px) que pode ser cortado pela borda, texto girado 90°.
+- [ ] Decidir os nomes e quantos registros existem.
+- [ ] Escrever as regras de cada registro no `regras.md` + tokens próprios (`--arrojado-*`).
+- [ ] O briefing pergunta o registro? Ou a IA escolhe?
+
+## Fluxo Drive → peça (teste 10/12)
+- [x] Ler fotos da pasta **Tadu** do Google Drive pelo conector: funciona, a foto chega como arquivo.
+- [ ] Levar as peças para o Doop: o upload foi bloqueado pelo modo automático (fotos de cliente indo para serviço externo). Precisa de autorização do Bento.
+- [ ] Foto 01 no Editorial: Topo legível a olho, mas a checagem dá 2,4:1. Falso positivo de fundo colorido? Revisar a checagem.

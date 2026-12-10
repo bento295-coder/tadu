@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Teste Drive · Fundo arrojado</title>
+<link rel="stylesheet" href="../../manual/tokens.css"><link rel="stylesheet" href="../../manual/fundo.css">
+<style>
+/* REGISTRO: ARROJADO (exploratório)
+   Mesmo vocabulário do Fundo (branco, preto, grotesca, foto como bloco),
+   mas com três licenças que o registro "conservador" não tem:
+   1. a foto pode sangrar em até dois lados;
+   2. existe um tipo gigante, que pode ser cortado pela borda;
+   3. o texto pode girar 90°. */
+:root{
+  --arrojado-tipo-gigante: 330px;
+  --arrojado-entrelinha-gigante: .78;
+  --arrojado-tipo-apoio: 24px;
+}
+body{margin:0;display:flex;gap:40px;align-items:flex-start}
+.gigante{position:absolute;margin:0;font-size:var(--arrojado-tipo-gigante);line-height:var(--arrojado-entrelinha-gigante);
+  letter-spacing:-.045em;text-transform:uppercase;white-space:nowrap}
+.apoio{position:absolute;margin:0;font-size:var(--arrojado-tipo-apoio);line-height:var(--entrelinha);text-transform:uppercase}
+.pagina .solta{position:absolute;object-fit:cover}
+</style></head><body>
+
+<!-- 2 · foto sangra no topo e à direita; palavra gigante cortada à esquerda -->
+<div class="pagina feed" id="feed-2">
+  <img class="solta" src="fotos/03.jpg" style="top:0;right:0;width:780px;height:930px;object-position:60% 70%">
+  <p class="apoio" style="top:30px;left:30px;width:210px">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor.</p>
+  <p class="apoio" style="top:880px;left:30px">(02)</p>
+  <p class="gigante" style="left:-18px;bottom:22px">Lorem</p>
+</div>
+
+<!-- 3 · foto em faixa vertical sangrando topo e base; palavra gigante girada -->
+<div class="pagina feed" id="feed-3">
+  <img class="solta" src="fotos/06.jpg" style="top:0;left:330px;width:470px;height:1350px;object-position:58% center">
+  <p class="gigante" style="left:20px;bottom:30px;transform:rotate(-90deg);transform-origin:left bottom;translate:262px 0">Ipsum</p>
+  <p class="apoio" style="top:30px;right:30px;width:220px;text-align:right">(03)</p>
+  <p class="apoio" style="bottom:30px;right:30px;width:220px">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+</div>
+
+</body></html>
